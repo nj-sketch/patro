@@ -1,0 +1,16 @@
+{
+  "name": "नेपाली पात्रो २०८३ | Nepali Patro",
+  "short_name": "Patro 2083",
+  "description": "Mobile-first Nepali Calendar (BS 2083) with corresponding English (AD) dates, holidays, and festivals.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

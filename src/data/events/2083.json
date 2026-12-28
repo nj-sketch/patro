@@ -1,0 +1,513 @@
+[
+  {
+    "month": 1,
+    "day": 1,
+    "title": { "ne": "नेपाली नयाँ वर्ष २०८३", "en": "Nepali New Year 2083 BS" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 1,
+    "day": 4,
+    "title": { "ne": "मातातीर्थ औँसी (आमाको मुख हेर्ने दिन)", "en": "Matatirtha Aunshi (Mother's Day)" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 1,
+    "day": 7,
+    "title": { "ne": "अक्षय तृतीया", "en": "Akshaya Tritiya" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 1,
+    "day": 11,
+    "title": { "ne": "लोकतन्त्र दिवस", "en": "Loktantra Diwas" },
+    "isPublicHoliday": false,
+    "category": "observance"
+  },
+  {
+    "month": 1,
+    "day": 18,
+    "title": { "ne": "बुद्ध जयन्ती / उभौली पर्व / मजदुर दिवस", "en": "Buddha Jayanti / Ubhauli Parba / Workers' Day" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+
+  {
+    "month": 2,
+    "day": 14,
+    "title": { "ne": "इद-उल-अज्हा (बकर इद)", "en": "Eid-ul-Adha (Bakra Eid)" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "चन्द्रमाको दृश्यमा आधारित", "en": "Subject to moon sighting" }
+  },
+  {
+    "month": 2,
+    "day": 15,
+    "title": { "ne": "गणतन्त्र दिवस", "en": "Republic Day (Ganatantra Diwas)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 2,
+    "day": 21,
+    "title": { "ne": "जातीय भेदभाव उन्मूलन दिवस", "en": "Day Against Caste Discrimination" },
+    "isPublicHoliday": false,
+    "category": "observance"
+  },
+
+  {
+    "month": 3,
+    "day": 6,
+    "title": { "ne": "सिथी नखः / कुमार षष्ठी", "en": "Sithi Nakha / Kumar Shasthi" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 3,
+    "day": 11,
+    "title": { "ne": "निर्जला एकादशी", "en": "Nirjala Ekadashi" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 3,
+    "day": 15,
+    "title": { "ne": "राष्ट्रिय धान दिवस / दही चिउरा खाने दिन", "en": "National Paddy Day (Asar 15)" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 3,
+    "day": 29,
+    "title": { "ne": "भानु जयन्ती", "en": "Bhanu Jayanti" },
+    "isPublicHoliday": false,
+    "category": "observance"
+  },
+
+  {
+    "month": 4,
+    "day": 1,
+    "title": { "ne": "साउने संक्रान्ति", "en": "Saune Sankranti" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 4,
+    "day": 9,
+    "title": { "ne": "हरिशयनी एकादशी", "en": "Harishayani Ekadashi" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 4,
+    "day": 13,
+    "title": { "ne": "गुरु पूर्णिमा", "en": "Guru Purnima" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 4,
+    "day": 15,
+    "title": { "ne": "खिर खाने दिन", "en": "Khir Khane Din" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 4,
+    "day": 26,
+    "title": { "ne": "घण्टाकर्ण चतुर्दशी (गठेमंगल)", "en": "Ghantakarna Chaturdashi (Gathamuga)" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+
+  {
+    "month": 5,
+    "day": 1,
+    "title": { "ne": "नाग पञ्चमी", "en": "Nag Panchami" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 5,
+    "day": 12,
+    "title": { "ne": "जनै पूर्णिमा / रक्षा बन्धन", "en": "Janai Purnima / Raksha Bandhan" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 5,
+    "day": 13,
+    "title": { "ne": "गाईजात्रा", "en": "Gai Jatra" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "काठमाडौं उपत्यका र नेवार समुदायका लागि बिदा", "en": "Kathmandu Valley & Newar community" }
+  },
+  {
+    "month": 5,
+    "day": 19,
+    "title": { "ne": "श्रीकृष्ण जन्माष्टमी / गौरा पर्व", "en": "Shree Krishna Janmashtami / Gaura Parba" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 5,
+    "day": 22,
+    "title": { "ne": "निजामती सेवा दिवस", "en": "Civil Service Day" },
+    "isPublicHoliday": false,
+    "category": "observance"
+  },
+  {
+    "month": 5,
+    "day": 26,
+    "title": { "ne": "कुशे औँसी (बुबाको मुख हेर्ने दिन)", "en": "Kushe Aunshi (Father's Day)" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 5,
+    "day": 28,
+    "title": { "ne": "दर खाने दिन", "en": "Dar Khane Din" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 5,
+    "day": 29,
+    "title": { "ne": "हरितालिका तीज", "en": "Haritalika Teej" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "महिलाहरूका लागि सार्वजनिक बिदा", "en": "Public holiday for women" }
+  },
+  {
+    "month": 5,
+    "day": 30,
+    "title": { "ne": "ऋषि पञ्चमी", "en": "Rishi Panchami" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+
+  {
+    "month": 6,
+    "day": 1,
+    "title": { "ne": "विश्वकर्मा पूजा", "en": "Vishwakarma Puja" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 6,
+    "day": 3,
+    "title": { "ne": "संविधान दिवस (राष्ट्रिय दिवस)", "en": "Constitution Day (National Day)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 6,
+    "day": 9,
+    "title": { "ne": "इन्द्रजात्रा", "en": "Indra Jatra" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "काठमाडौं उपत्यकामा मात्र बिदा", "en": "Kathmandu Valley only" }
+  },
+  {
+    "month": 6,
+    "day": 11,
+    "title": { "ne": "सोह्र श्राद्ध आरम्भ", "en": "Sohra Shraddha Begins" },
+    "isPublicHoliday": false,
+    "category": "observance"
+  },
+  {
+    "month": 6,
+    "day": 18,
+    "title": { "ne": "जितिया पर्व", "en": "Jitiya Parba" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "जितिया पर्व मनाउने महिलाहरूका लागि बिदा", "en": "Holiday for women observing Jitiya" }
+  },
+  {
+    "month": 6,
+    "day": 25,
+    "title": { "ne": "घटस्थापना (दशैं आरम्भ)", "en": "Ghatasthapana (Dashain Begins)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 6,
+    "day": 31,
+    "title": { "ne": "फूलपाती", "en": "Phulpati" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+
+  {
+    "month": 7,
+    "day": 1,
+    "title": { "ne": "महाअष्टमी / कालरात्रि", "en": "Maha Ashtami / Kaal Ratri" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 3,
+    "title": { "ne": "महानवमी", "en": "Maha Nawami" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 4,
+    "title": { "ne": "विजया दशमी (दशैं टीका)", "en": "Bijaya Dashami (Dashain Tika)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 5,
+    "title": { "ne": "एकादशी (दशैं बिदा)", "en": "Dashain Holiday (Ekadashi)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 6,
+    "title": { "ne": "द्वादशी (दशैं बिदा)", "en": "Dashain Holiday (Dwadashi)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 9,
+    "title": { "ne": "कोजाग्रत पूर्णिमा", "en": "Kojagrat Purnima" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 7,
+    "day": 20,
+    "title": { "ne": "धनतेरस", "en": "Dhanteras" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 7,
+    "day": 21,
+    "title": { "ne": "काग तिहार", "en": "Kaag Tihar" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 7,
+    "day": 22,
+    "title": { "ne": "कुकुर तिहार / लक्ष्मी पूजा", "en": "Kukur Tihar / Laxmi Puja" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 23,
+    "title": { "ne": "गाई पूजा / तिहार बिदा", "en": "Gai Puja / Tihar Holiday" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 24,
+    "title": { "ne": "म्ह पूजा / गोवर्द्धन पूजा / नेपाल संवत् ११४७", "en": "Mha Puja / Govardhan Puja / Nepal Sambat 1147" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 25,
+    "title": { "ne": "भाइटीका / किजा पूजा", "en": "Bhai Tika / Kija Puja" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 7,
+    "day": 29,
+    "title": { "ne": "छठ पर्व", "en": "Chhath Parba" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+
+  {
+    "month": 8,
+    "day": 4,
+    "title": { "ne": "हरिबोधिनी एकादशी / तुलसी विवाह", "en": "Haribodhini Ekadashi / Tulasi Bibah" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 8,
+    "day": 8,
+    "title": { "ne": "गुरु नानक जयन्ती", "en": "Guru Nanak Jayanti" },
+    "isPublicHoliday": false,
+    "category": "festival",
+    "note": { "ne": "सिख धर्मावलम्बीहरूका लागि बिदा", "en": "Holiday for Sikh community" }
+  },
+  {
+    "month": 8,
+    "day": 21,
+    "title": { "ne": "बाला चतुर्दशी", "en": "Bala Chaturdashi" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 8,
+    "day": 28,
+    "title": { "ne": "विवाह पञ्चमी", "en": "Bibaha Panchami" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+
+  {
+    "month": 9,
+    "day": 9,
+    "title": { "ne": "योमरी पुन्ही / उधौली पर्व / धान्य पूर्णिमा", "en": "Yomari Punhi / Udhauli Parba / Dhanya Purnima" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 9,
+    "day": 10,
+    "title": { "ne": "क्रिसमस डे", "en": "Christmas Day" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 9,
+    "day": 15,
+    "title": { "ne": "तमु ल्होसार", "en": "Tamu Lhosar" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 9,
+    "day": 17,
+    "title": { "ne": "अंग्रेजी नयाँ वर्ष २०२७", "en": "English New Year 2027" },
+    "isPublicHoliday": false,
+    "category": "observance"
+  },
+  {
+    "month": 9,
+    "day": 24,
+    "title": { "ne": "तोल ल्होसार", "en": "Tol Lhosar" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 9,
+    "day": 27,
+    "title": { "ne": "पृथ्वी जयन्ती / राष्ट्रिय एकता दिवस", "en": "Prithvi Jayanti / National Unity Day" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+
+  {
+    "month": 10,
+    "day": 1,
+    "title": { "ne": "माघे संक्रान्ति / माघी पर्व", "en": "Maghe Sankranti / Maghi Parba" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 10,
+    "day": 8,
+    "title": { "ne": "श्री स्वस्थानी व्रत आरम्भ", "en": "Shree Swasthani Brata Begins" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 10,
+    "day": 16,
+    "title": { "ne": "सहिद दिवस", "en": "Martyrs' Day (Shahid Diwas)" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 10,
+    "day": 24,
+    "title": { "ne": "सोनाम ल्होसार", "en": "Sonam Lhosar" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 10,
+    "day": 28,
+    "title": { "ne": "बसन्त पञ्चमी / सरस्वती पूजा", "en": "Basanta Panchami / Saraswati Puja" },
+    "isPublicHoliday": false,
+    "category": "festival",
+    "note": { "ne": "शिक्षण संस्थाहरूमा बिदा", "en": "Holiday for educational institutions" }
+  },
+
+  {
+    "month": 11,
+    "day": 7,
+    "title": { "ne": "राष्ट्रिय प्रजातन्त्र दिवस", "en": "National Democracy Day" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 11,
+    "day": 8,
+    "title": { "ne": "श्री स्वस्थानी व्रत समाप्ति", "en": "Shree Swasthani Brata Ends" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  },
+  {
+    "month": 11,
+    "day": 22,
+    "title": { "ne": "महाशिवरात्रि / नेपाली सेना दिवस", "en": "Maha Shivaratri / Army Day" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 11,
+    "day": 24,
+    "title": { "ne": "अन्तर्राष्ट्रिय महिला दिवस", "en": "International Women's Day" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+  {
+    "month": 11,
+    "day": 25,
+    "title": { "ne": "ग्याल्पो ल्होसार", "en": "Gyalpo Lhosar" },
+    "isPublicHoliday": true,
+    "category": "holiday"
+  },
+
+  {
+    "month": 12,
+    "day": 7,
+    "title": { "ne": "फागु पूर्णिमा (पहाडी होली)", "en": "Fagu Purnima (Hilly Holi)" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "हिमाली र पहाडी जिल्लाहरूमा बिदा", "en": "Holiday in Himalayan & Hilly districts" }
+  },
+  {
+    "month": 12,
+    "day": 8,
+    "title": { "ne": "तराई होली", "en": "Terai Holi" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "तराईका जिल्लाहरूमा बिदा", "en": "Holiday in Terai districts" }
+  },
+  {
+    "month": 12,
+    "day": 23,
+    "title": { "ne": "घोडेजात्रा", "en": "Ghode Jatra" },
+    "isPublicHoliday": true,
+    "category": "holiday",
+    "note": { "ne": "काठमाडौं उपत्यकामा मात्र बिदा", "en": "Kathmandu Valley only" }
+  },
+  {
+    "month": 12,
+    "day": 29,
+    "title": { "ne": "चैती छठ", "en": "Chaiti Chhath" },
+    "isPublicHoliday": false,
+    "category": "festival"
+  }
+]
