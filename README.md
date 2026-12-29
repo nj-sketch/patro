@@ -39,6 +39,17 @@ pnpm test
 pnpm build
 ```
 
+## GitHub Pages Deployment
+
+Before deploying, a repository administrator must open **Settings → Pages** and
+select **GitHub Actions** as the build and deployment source. The workflow's
+`GITHUB_TOKEN` cannot enable Pages itself.
+
+The workflow deploys pushes to `main` and can also be started from **Actions →
+Deploy to GitHub Pages → Run workflow**. If deployment failed with a 404 because
+Pages was not enabled, configure Pages first, then rerun the failed job or start
+the workflow again.
+
 ## License
 
 [MIT](./LICENSE)
